@@ -1,0 +1,10 @@
+flask
+flask-cors
+pandas
+transformers
+torch
+telethon
+python-dotenv
+yfinance
+fpdf
+google-generativeai
